@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.5.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-13T22:12:39.233Z",
+  "generatedAt": "2026-12-13T22:51:51.732Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -226,6 +226,11 @@
       "size": 7012
     },
     {
+      "path": "lib/ops/Exposure.js",
+      "sha256": "51413be3310925900c5440d3153aaef7ef6553f1c1c2ef792097c6fc72115d24",
+      "size": 10963
+    },
+    {
       "path": "lib/ops/Guardian.js",
       "sha256": "e3694db680e3fcbbb85462417e8da1e347401d09bd300021237d094cf781155e",
       "size": 6760
@@ -249,6 +254,11 @@
       "path": "lib/ops/Phase.js",
       "sha256": "d3635db039776310eac880776a5cf57dc020153f2c3e44578b532d88457faefd",
       "size": 2566
+    },
+    {
+      "path": "lib/ops/Posture.js",
+      "sha256": "e88d9b113d9b14bd584b1a72e8fe343fde0a1a71d7d49da5dfa04532ceffc34b",
+      "size": 9137
     },
     {
       "path": "lib/ops/ProcRegistry.js",
@@ -452,8 +462,8 @@
     },
     {
       "path": "lib/vault/Vault.js",
-      "sha256": "2b652e9f05e58f2cb662e5402024658a8cedbddcde2b28855435efb79314da95",
-      "size": 1028936
+      "sha256": "f4a7d0fdfb03554415acefeef1243e416430b58efde884169243b272656e4f57",
+      "size": 1033281
     },
     {
       "path": "lib/vault/notesLimits.js",
@@ -461,9 +471,24 @@
       "size": 601
     },
     {
+      "path": "lib/webserver/RouteScopes.js",
+      "sha256": "d94b834419cb1b69d39c1e208460ddfe25121f689bffde197931972fb2409295",
+      "size": 7412
+    },
+    {
+      "path": "lib/webserver/SessionRegistry.js",
+      "sha256": "f028b26240f5644e8585aa6db1fbdeeef4e832e5004db044e7c74b9a285e45bb",
+      "size": 6600
+    },
+    {
+      "path": "lib/webserver/Throttle.js",
+      "sha256": "8421888ba272d2680314961528066ee364c7526ddc5c11fee2526637543fdacf",
+      "size": 7523
+    },
+    {
       "path": "lib/webserver/UiAuth.js",
-      "sha256": "1519f0b869721775e1038082ec77aa098cf452f15bb881ae8a773895e1282e86",
-      "size": 5480
+      "sha256": "aa3b9ec6b2e731839e1c6fddfa9a0a566975eb4897a7a6aa5aba892a23258500",
+      "size": 5986
     },
     {
       "path": "lib/webserver/apiV1.js",
@@ -472,8 +497,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "4df2df57ce3bd1809f4bfe6357fea14e43d528a220764fb344e4d0b9f09f791f",
-      "size": 235492
+      "sha256": "652c25f9eebe44eaa1ed482a652962e56ac56f4c85ba889a1ea7acbc5005ba1c",
+      "size": 249092
     },
     {
       "path": "lib/webserver/kitView.js",
