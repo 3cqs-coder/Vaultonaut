@@ -1,0 +1,25 @@
+# Keeps the build context small and free of local state. The Dockerfile copies an explicit set of files, so anything
+# excluded here is simply never sent to the build. This file sits BESIDE the Dockerfile (docker/Dockerfile.dockerignore)
+# rather than at the repository root: BuildKit automatically pairs docker/Dockerfile with docker/Dockerfile.dockerignore,
+# so the project's build path — the release CI (docker/build-push-action, buildx) and `docker compose up --build`
+# (context: .., dockerfile: docker/Dockerfile), both BuildKit — honors it, and the exclusions live next to the file they
+# describe. The legacy non-BuildKit builder would ignore this file and send the whole repo (slower, never broken). lib/test
+# and lib/scripts are left out on purpose: neither is part of the signed release manifest and the runtime never loads
+# either — excluding them also keeps the container's self-attest perfectly clean (it reports the signed set with no stray
+# "extra file" to explain). The Dockerfile also prunes those two directories after copying lib, as a hard guarantee that
+# holds even under the legacy builder, which does not read this file.
+.git
+.github
+.claude
+node_modules
+**/node_modules
+src-tauri
+lib/test
+lib/scripts
+.test-data
+docs/BACKLOG.md
+docs/TEAM-VAULTS-DESIGN.md
+**/*.log
+**/.DS_Store
+.env
+.env.*

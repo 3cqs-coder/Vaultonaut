@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.5.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-13T20:14:58.986Z",
+  "generatedAt": "2026-12-13T22:12:39.233Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -217,8 +217,8 @@
     },
     {
       "path": "lib/notify/Notify.js",
-      "sha256": "8e8f35b91b35ccc3526b59d8a4585dd65325dc26787b2929a4e40403df5e477b",
-      "size": 6577
+      "sha256": "784f6c4ccd08870e5a624de26009dbb9d5b1ec11e096595f8ee5f138d0758ab8",
+      "size": 7079
     },
     {
       "path": "lib/notify/UpdateCheck.js",
@@ -232,8 +232,8 @@
     },
     {
       "path": "lib/ops/Logger.js",
-      "sha256": "2c8801bcef5a638171e4831aec612f78fe1ea7ce44adfc03b23301f67ca5d647",
-      "size": 11945
+      "sha256": "47bf3a8c194843330f1100ddb48f4301d2319b14d866b4103a009215b3f412c4",
+      "size": 9970
     },
     {
       "path": "lib/ops/Metrics.js",
@@ -254,6 +254,11 @@
       "path": "lib/ops/ProcRegistry.js",
       "sha256": "d8acf9d2693a654bc1a591c354b8af61283d2286f573cecee12584d1f7900c1b",
       "size": 10662
+    },
+    {
+      "path": "lib/ops/Redact.js",
+      "sha256": "84adf1df3c39896d6cdcdbcb1047173471d7c713a2ec10103a08e4ab19f8062f",
+      "size": 6868
     },
     {
       "path": "lib/ops/SdNotify.js",
@@ -467,8 +472,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "5c5389de73e0d6bdf32e15b0e549c0ad507ba013286485193fd666b597ae0992",
-      "size": 234834
+      "sha256": "4df2df57ce3bd1809f4bfe6357fea14e43d528a220764fb344e4d0b9f09f791f",
+      "size": 235492
     },
     {
       "path": "lib/webserver/kitView.js",
