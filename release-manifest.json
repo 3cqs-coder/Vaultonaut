@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.5.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-13T22:54:24.624Z",
+  "generatedAt": "2026-12-13T23:10:38.630Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -472,8 +472,8 @@
     },
     {
       "path": "lib/webserver/RouteScopes.js",
-      "sha256": "d94b834419cb1b69d39c1e208460ddfe25121f689bffde197931972fb2409295",
-      "size": 7412
+      "sha256": "59ec377c6f0bd3523699997370662ed77436b938601c840e7c8b866b2a1da354",
+      "size": 7467
     },
     {
       "path": "lib/webserver/SessionRegistry.js",
@@ -497,8 +497,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "652c25f9eebe44eaa1ed482a652962e56ac56f4c85ba889a1ea7acbc5005ba1c",
-      "size": 249092
+      "sha256": "32a026ea39830da9d6a666543ce4bcc82e0f5bc6ebf5f8bd1d0f0081be67e50e",
+      "size": 252457
     },
     {
       "path": "lib/webserver/kitView.js",
@@ -512,8 +512,8 @@
     },
     {
       "path": "lib/webserver/public/css/app.css",
-      "sha256": "79da97e962d130b418a3b591da8d2dfea2ba6c66ef1896c452ef68e3e74cb263",
-      "size": 124344
+      "sha256": "62c9e97d47bd2b566223080344506034c226c62ed56fa7cebdb2b2a6a985124c",
+      "size": 129901
     },
     {
       "path": "lib/webserver/public/css/theme.css",
@@ -587,8 +587,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "8440ad4f175747030bac95e13e3fe78218c2999b0a382261be27df11aed18275",
-      "size": 492068
+      "sha256": "f0639dd51fc98dfadcc7ce543cb7b96bfaf92d658b9934df10322dac34d8be8e",
+      "size": 503104
     },
     {
       "path": "lib/webserver/public/js/login.js",
@@ -702,8 +702,8 @@
     },
     {
       "path": "lib/webserver/public/shared/dashboard-model.js",
-      "sha256": "500794e6f9d1a29014b5b75ce2e331805ea503d37b1490e9013f63fd46445fc8",
-      "size": 14608
+      "sha256": "a24446247eb4e2b52e316eb30200a916889ff8660005e8d92167d79f7752f5be",
+      "size": 18395
     },
     {
       "path": "lib/webserver/public/shared/devices-model.js",
@@ -737,13 +737,13 @@
     },
     {
       "path": "lib/webserver/public/shared/ui-strings.js",
-      "sha256": "41747275c27325b20241504ddedeb0cb2131d85f2081227ddf8aba95bc9d5e20",
-      "size": 4923
+      "sha256": "e6708da6b15420f4594c5225225fced85e0d42990e1ea75b70fc82b49fb197ac",
+      "size": 7770
     },
     {
       "path": "lib/webserver/public/views/index.ejs",
-      "sha256": "3ca40030e0c11e220d9044bd0e3f4a8487f23230081c994d95cca58cf46d600c",
-      "size": 147483
+      "sha256": "dc77f96c467a0b371ff167e59a3cca71faa6a6857721231fc3d4781fb2265d96",
+      "size": 152421
     },
     {
       "path": "lib/webserver/public/views/login.ejs",
