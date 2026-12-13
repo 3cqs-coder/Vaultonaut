@@ -105,8 +105,40 @@ jobs:
         shell: bash
         run: npm run verify:build
 
+  # SEC-08: a dependency-vulnerability gate plus a Software Bill of Materials. Runs on every push and pull request (so
+  # a vulnerable dependency is caught before it can reach a release) and GATES the build below, so a release can never
+  # ship with a known high/critical advisory in what it bundles. `npm audit` is the gate — built in, no third-party
+  # action, so this job also runs unchanged on self-hosted Forgejo runners — and it fails on a HIGH or CRITICAL
+  # advisory in the PRODUCTION tree. It then writes a reproducible CycloneDX SBOM of exactly what ships and uploads it;
+  # the release job attaches it as a published asset anyone can re-scan independently (OSV-Scanner, Grype,
+  # Dependency-Track). --ignore-scripts matches the build: no dependency runs an install hook here.
+  deps:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.11.1
+      - name: Install app dependencies
+        shell: bash
+        run: npm install --ignore-scripts --no-fund   # NOT --no-audit: this job needs the audit data
+      - name: Audit production dependencies (fail on high/critical)
+        shell: bash
+        run: npm run audit:deps
+      - name: Generate the CycloneDX SBOM
+        shell: bash
+        run: |
+          node lib/scripts/sbom.js --out sbom/vaultonaut-sbom.cdx.json
+          echo "SBOM SHA-256:"; shasum -a 256 sbom/vaultonaut-sbom.cdx.json
+      - name: Upload the SBOM
+        uses: actions/upload-artifact@v4
+        with:
+          name: vaultonaut-sbom
+          if-no-files-found: error
+          path: sbom/*.cdx.json
+
   build:
-    needs: test
+    needs: [test, deps]
     # Only build installers for a real release: a version-tag push, or a manual run. A plain branch push or a pull
     # request runs the tests above and stops there — no installers, and (since release needs build) no release job.
     if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'

@@ -55,3 +55,8 @@ src-tauri/mobile-shell/
 
 # Assembled mobile web bundle (built from lib/webserver/public by build-mobile-dist.js; a build artifact, not source)
 src-tauri/mobile-dist/
+
+# Generated SBOMs (build artifacts; CI generates and attaches them to releases)
+/build/
+/sbom/
+*.cdx.json

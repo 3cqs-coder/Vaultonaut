@@ -1,6 +1,6 @@
 {
   "name": "vaultonaut",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Simple, cross-platform, real-time encrypted virtual disks. Create a portable encrypted vault and mount it as an ordinary drive; files are encrypted and decrypted on the fly.",
   "main": "lib/index.js",
   "author": "3CQS",
@@ -41,7 +41,9 @@
     "sign:check": "node lib/scripts/sign-release.js --check",
     "verify:build": "node lib/scripts/verify-build.js",
     "test": "node -r ./lib/test/_setup.js lib/test/smoke.js",
-    "test:all": "node lib/test/_runall.js"
+    "test:all": "node lib/test/_runall.js",
+    "sbom": "node lib/scripts/sbom.js",
+    "audit:deps": "npm audit --omit=dev --audit-level=high"
   },
   "dependencies": {
     "@hyzyla/pdfium": "^3.0.1",
