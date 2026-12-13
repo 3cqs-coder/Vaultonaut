@@ -44,18 +44,18 @@
     "test:all": "node lib/test/_runall.js"
   },
   "dependencies": {
-    "@hyzyla/pdfium": "^3.0.0",
-    "@noble/curves": "^2.4.0",
+    "@hyzyla/pdfium": "^3.0.1",
+    "@noble/curves": "^2.5.0",
     "archiver": "^8.0.0",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
     "hash-wasm": "^4.13.0",
-    "jimp": "^2.2.1",
-    "mammoth": "^1.13.0",
+    "jimp": "^2.3.0",
+    "mammoth": "^1.13.1",
     "minisearch": "^7.2.0",
-    "read-excel-file": "^9.3.20",
+    "read-excel-file": "^9.3.27",
     "tesseract.js": "^7.0.0",
-    "unpdf": "^2.2.3",
+    "unpdf": "^3.1.0",
     "unzipper": "^0.12.5"
   },
   "overrides": {

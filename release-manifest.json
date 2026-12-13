@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.5.0",
   "algo": "sha256",
-  "generatedAt": "2026-11-30T02:04:14.384Z",
+  "generatedAt": "2026-12-13T20:14:58.986Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -297,7 +297,7 @@
     },
     {
       "path": "lib/platform/RcloneSetup.js",
-      "sha256": "be76519cba1de0c46fbc79feb7ebfc1b5f5a4f68b05b78800e2b5eef1b5eb9c4",
+      "sha256": "fcd6dc503724df5f7dca8121d76a88946b419558a41587e5d31dc38fb42690f4",
       "size": 29330
     },
     {
@@ -727,7 +727,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "c6c193f1733de04f37cf8cf63b44914c330aa220521d74d30a91e786e39f40ed",
+      "sha256": "a0e5f52eee6e7d9405b3ec8c556cb15ee92942b3b1418bdc2199e8a5e0025fcb",
       "size": 1878
     },
     {
