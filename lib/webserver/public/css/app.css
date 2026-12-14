@@ -1505,6 +1505,19 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 .sec-row-meta { margin-top: var(--sp-2); font-size: 12px; }
 .sec-mono { font-family: var(--mono, ui-monospace, monospace); font-size: 12px; }
 .sec-warn-text { color: var(--warn); }
+/* This-session timeline (SEC-01b). An event row is dot · label/detail (grows) · relative time; reuses the shared row,
+   dot tints, and mono tag so it reads as one system with the sessions/tokens lists. */
+.sec-card-actions { display: flex; gap: var(--sp-5); flex: none; }
+.sec-evt { align-items: center; }
+.sec-evt .sec-hl-dot { margin-right: var(--sp-5); }
+.sec-evt .sec-row-main { flex: 1 1 auto; }
+.sec-evt-label { font-weight: 600; }
+.sec-evt-when { flex: none; font-size: 12px; white-space: nowrap; color: var(--muted); }
+.sec-more { align-self: flex-start; margin-top: var(--sp-5); }
+/* Lockdown: a danger-accented ghost button. Resting state keeps the normal (accessible) text color and only the
+   border is tinted, so contrast holds in every theme; the full danger fill appears on hover/focus as the affordance. */
+.sec-danger-btn { border-color: var(--danger); }
+.sec-danger-btn:hover, .sec-danger-btn:focus-visible { background: var(--danger); color: #fff; border-color: var(--danger); }
 .sec-badge { display: inline-block; margin-left: var(--sp-4); padding: 1px 8px; border-radius: var(--radius-pill); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; background: var(--panel); color: var(--muted); }
 .sec-badge-read { background: var(--accent-soft); color: var(--accent-ink); }
 .sec-badge-write { background: var(--warn-bg); color: var(--warn); }

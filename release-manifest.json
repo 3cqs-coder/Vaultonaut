@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-14T21:15:59.188Z",
+  "generatedAt": "2026-12-14T21:53:25.993Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -527,8 +527,8 @@
     },
     {
       "path": "lib/webserver/public/css/app.css",
-      "sha256": "43168b921582fcd9f2f1211c9ca8f167f5a1e141fa82f920e76462124cb781f8",
-      "size": 130503
+      "sha256": "7b8e4271be8b8b2e7a0345cd148e5f20fb4ac0d62fa9ed1e9848d75063f3881d",
+      "size": 131506
     },
     {
       "path": "lib/webserver/public/css/theme.css",
@@ -602,8 +602,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "c22dd84e4aedae5b8024f9eda9da7d41c194af712c9e02bdc6dcfebd4c75c435",
-      "size": 506403
+      "sha256": "ca27806dc966311ed2fe34409cb4395ca7d78ed41d0d2ae9cbc7ccd81f25c958",
+      "size": 512356
     },
     {
       "path": "lib/webserver/public/js/login.js",
@@ -752,13 +752,13 @@
     },
     {
       "path": "lib/webserver/public/shared/ui-strings.js",
-      "sha256": "45da048a284997f63f201c1edc03b1dc24cf2f4763bb884a45d74124152bf679",
-      "size": 9582
+      "sha256": "ba3cbdaeea4ed771ad488af0ce310ed89370f87ac174ed445e719439754ca2de",
+      "size": 14218
     },
     {
       "path": "lib/webserver/public/views/index.ejs",
-      "sha256": "347067a138e910df66e91509c5975f940bba04741b706a94ac7183a5e4bcf448",
-      "size": 152513
+      "sha256": "4062d267805b4fada95a54ccb6a20f67ad5a23ee0470612952990e7f36181f9b",
+      "size": 153702
     },
     {
       "path": "lib/webserver/public/views/login.ejs",
