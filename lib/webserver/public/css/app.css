@@ -116,7 +116,7 @@ body {
 .side-nav { display: flex; flex-direction: column; }
 .side-group { margin-bottom: 12px; }
 .side-group-label { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-	color: var(--faint); padding: 6px 10px 5px; white-space: nowrap; }
+	color: var(--muted); padding: 6px 10px 5px; white-space: nowrap; }
 .side-link { display: flex; align-items: center; gap: 11px; width: 100%; margin-bottom: 1px;
 	padding: 9px 11px; border: 0; border-left: 3px solid transparent; border-radius: 9px;
 	background: transparent; color: var(--muted); cursor: pointer; font: inherit; font-size: 13.5px;
@@ -1405,10 +1405,10 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 .notes-pm-title { font-size: 15px; margin: 0; }
 .notes-pm-vaultname { font-size: 11.5px; margin: 2px 0 0; overflow: hidden; text-overflow: ellipsis; }
 .notes-pm-nav { padding: 8px 10px; overflow: auto; flex: 1 1 auto; }
-.notes-pm-seclabel { font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--faint); padding: 8px 8px 5px; font-weight: 700; }
+.notes-pm-seclabel { font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding: 8px 8px 5px; font-weight: 700; }
 .notes-pm-navitem { display: flex; align-items: center; gap: 11px; width: 100%; text-align: left; padding: 8px 10px; border: 0; border-left: 3px solid transparent; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font: inherit; font-size: 13.5px; font-weight: 500; margin-bottom: 1px; }
 .notes-pm-navitem .notes-pm-ic { width: 18px; text-align: center; opacity: .9; flex: none; }
-.notes-pm-navitem .notes-pm-count { margin-left: auto; font-size: 11px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.notes-pm-navitem .notes-pm-count { margin-left: auto; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .notes-pm-navitem:hover { background: var(--hover); color: var(--text); }
 .notes-pm-navitem.on { color: var(--accent-ink); font-weight: 600; background: var(--accent-soft); border-left-color: var(--accent-btn); border-radius: 0 8px 8px 0; }
 .notes-pm-watch { padding: 0 10px 4px; flex: none; }
@@ -1514,7 +1514,8 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 /* Token create */
 .sec-add { margin-top: var(--sp-7); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: var(--sp-5) var(--sp-6); }
 .sec-add-body { padding-top: var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-6); }
-.sec-add-actions { display: flex; align-items: center; gap: var(--sp-6); }
+.sec-add-actions { display: flex; align-items: center; gap: var(--sp-6); flex-wrap: wrap; }
+.sec-add-actions > #secTokMsg { min-width: 0; } /* let a long localized status string wrap instead of overflowing the card */
 .sec-tok-result { padding: var(--sp-6); border-radius: var(--radius-sm); border: 1px solid var(--accent-quiet); background: var(--accent-soft); }
 .sec-tok-once { margin: 0 0 var(--sp-4); font-size: 12px; font-weight: 600; color: var(--accent-ink); }
 .sec-tok-value { display: block; margin-bottom: var(--sp-5); padding: var(--sp-5); border-radius: var(--radius-sm); background: var(--panel); border: 1px solid var(--border); font-family: var(--mono, ui-monospace, monospace); font-size: 13px; word-break: break-all; }

@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-14T01:31:41.363Z",
+  "generatedAt": "2026-12-14T04:05:53.442Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "docs/README.md",
-      "sha256": "e4ac4945c5b2fb4762f136ecdceedcc8abd7e62ca38d068a56b336713239e31e",
-      "size": 244120
+      "sha256": "1edff67b550e6ea6534a8435a2de0fe1ef4ce53dcce7638e30bb4fd815b82595",
+      "size": 245109
     },
     {
       "path": "docs/banner.png",
@@ -182,8 +182,8 @@
     },
     {
       "path": "lib/net/Net.js",
-      "sha256": "019fa940ea5825a1a0fd60db64aa8738360c0bc5495f6a8ca1b1b2b4be258fe9",
-      "size": 15230
+      "sha256": "ab5f219be96f930038bfd3cfb4f26299bbf2911d8d0ba3da9a7f504434637a9b",
+      "size": 15380
     },
     {
       "path": "lib/net/Onion.js",
@@ -226,9 +226,14 @@
       "size": 7012
     },
     {
+      "path": "lib/ops/CheckupInputs.js",
+      "sha256": "5ea126f30704c35df992a435f7861f1b2a6bc2acd1c74b73b4ec57022adc9038",
+      "size": 3664
+    },
+    {
       "path": "lib/ops/Exposure.js",
-      "sha256": "f5ee1660e81d5fc24626401eefd529004b2c1d5139d984feec012d3f2dc02606",
-      "size": 11449
+      "sha256": "b2b4149f0f8b030e4dbe259f4f5de7dfbf40a5120f9fd8d3ea371a95dcee9263",
+      "size": 13931
     },
     {
       "path": "lib/ops/Guardian.js",
@@ -257,8 +262,8 @@
     },
     {
       "path": "lib/ops/Posture.js",
-      "sha256": "e88d9b113d9b14bd584b1a72e8fe343fde0a1a71d7d49da5dfa04532ceffc34b",
-      "size": 9137
+      "sha256": "357951839709a004f73245b46cac9e8e025a2490481f835461242dda77308a02",
+      "size": 9222
     },
     {
       "path": "lib/ops/ProcRegistry.js",
@@ -302,8 +307,8 @@
     },
     {
       "path": "lib/platform/DriverInstall.js",
-      "sha256": "ecffa0888fd38c5b6ed241af796cb9999b3f745afe5249a723480226732cdf02",
-      "size": 4524
+      "sha256": "07b75691d112480d0498973f80d76140c9ca266aeda921c2eea1da14d122f434",
+      "size": 5348
     },
     {
       "path": "lib/platform/Launcher.js",
@@ -462,8 +467,8 @@
     },
     {
       "path": "lib/vault/Vault.js",
-      "sha256": "53dd1e1bb35502fe4b9639a5fbdae70c2b066ce6b118caa33750ccff8d27cc25",
-      "size": 1033301
+      "sha256": "0c58572e30b12ec871a73b4345c36f3e522579d2d0823b32e616dcbac8e193cc",
+      "size": 1033306
     },
     {
       "path": "lib/vault/notesLimits.js",
@@ -477,8 +482,8 @@
     },
     {
       "path": "lib/webserver/SessionRegistry.js",
-      "sha256": "f028b26240f5644e8585aa6db1fbdeeef4e832e5004db044e7c74b9a285e45bb",
-      "size": 6600
+      "sha256": "4422db1b9f9d2017186687609d70366a436b01c8944b49f37ec3fc7fb9cdbfc0",
+      "size": 9879
     },
     {
       "path": "lib/webserver/Throttle.js",
@@ -497,8 +502,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "c957ddd12466e09e3c7af8641f0a7547488a7ade677c60cf08dc1b46dfb1c799",
-      "size": 252922
+      "sha256": "a56f93e31044dc214695f3e99903b294348295543cc0d0df1785dfd879e7f937",
+      "size": 254337
     },
     {
       "path": "lib/webserver/kitView.js",
@@ -512,8 +517,8 @@
     },
     {
       "path": "lib/webserver/public/css/app.css",
-      "sha256": "2d3358884bf8b5de87106ef8059e17278bf5e4259d7c0e5a6f7bdb3fa3250f75",
-      "size": 130360
+      "sha256": "43168b921582fcd9f2f1211c9ca8f167f5a1e141fa82f920e76462124cb781f8",
+      "size": 130503
     },
     {
       "path": "lib/webserver/public/css/theme.css",
@@ -587,8 +592,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "51fc66da52fe268fb41946806395ede7392f6d8580014ea291f05dac3f9261e8",
-      "size": 505870
+      "sha256": "c22dd84e4aedae5b8024f9eda9da7d41c194af712c9e02bdc6dcfebd4c75c435",
+      "size": 506403
     },
     {
       "path": "lib/webserver/public/js/login.js",
@@ -702,8 +707,8 @@
     },
     {
       "path": "lib/webserver/public/shared/dashboard-model.js",
-      "sha256": "21ab7dce41296998f23041bb33aaed222c5f9df043b22fe7cf3c27b48d0bd8cc",
-      "size": 18855
+      "sha256": "7681f12b07f70b194d0257ac43dbeb16932aef08f5e1b58c1f79c0a97a27553f",
+      "size": 18942
     },
     {
       "path": "lib/webserver/public/shared/devices-model.js",
@@ -737,13 +742,13 @@
     },
     {
       "path": "lib/webserver/public/shared/ui-strings.js",
-      "sha256": "d541bafec9db82a7ca288e4cf6e976abc39e0f0be814139c5be6ea64ee735620",
-      "size": 9525
+      "sha256": "45da048a284997f63f201c1edc03b1dc24cf2f4763bb884a45d74124152bf679",
+      "size": 9582
     },
     {
       "path": "lib/webserver/public/views/index.ejs",
-      "sha256": "ef7a09cd5b947601fafef51c05e225dca95448c9ab2babd06db149e75e06f94c",
-      "size": 152446
+      "sha256": "347067a138e910df66e91509c5975f940bba04741b706a94ac7183a5e4bcf448",
+      "size": 152513
     },
     {
       "path": "lib/webserver/public/views/login.ejs",

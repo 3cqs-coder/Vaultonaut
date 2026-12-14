@@ -77,7 +77,15 @@ COPY --chown=node:node --from=builder /engine /engine
 # `node` user (uid 1000) already exists in the official base image. Only /data needs chowning; the app files were
 # copied with the right ownership above.
 RUN mkdir -p /data && chown node:node /data
+# Declare the data directory as a volume so `docker run` without an explicit mount still persists vault stores and node
+# state (and so the path is self-documenting). A named or bind mount in the compose file overrides this anonymous one.
+VOLUME ["/data"]
 USER node
+
+# Advisory only (EXPOSE publishes nothing by itself): the relay/serving control port the compose files map by default.
+# A role that listens on another port — e.g. a serving node on 8443 — maps its own port at run time; this is just the
+# documented default so `docker run -P` and image inspectors have a sensible port to show.
+EXPOSE 7443
 
 # Report healthy only once the node's port is accepting connections. Each role sets HEALTHCHECK_PORT in the compose
 # file (a relay's control port, or a serving node's serve port).
