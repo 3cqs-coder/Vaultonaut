@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-14T20:26:27.675Z",
+  "generatedAt": "2026-12-14T20:44:51.692Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -487,8 +487,8 @@
     },
     {
       "path": "lib/webserver/RouteScopes.js",
-      "sha256": "59ec377c6f0bd3523699997370662ed77436b938601c840e7c8b866b2a1da354",
-      "size": 7467
+      "sha256": "f47a570c6b6cdbbc5414d5f91fb0308a7553be363ead5f5dd8d6d14834cf0722",
+      "size": 7523
     },
     {
       "path": "lib/webserver/SessionRegistry.js",
@@ -512,8 +512,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "f0902b716787065b237f0cf3e89323c0b0607d50147e0ce938a1f600c6a83bad",
-      "size": 258491
+      "sha256": "7c6e05a21648a03c9cc03e98a9203e17a2abcc3bbbd391b40d6130a4ce5388ba",
+      "size": 261148
     },
     {
       "path": "lib/webserver/kitView.js",
