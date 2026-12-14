@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-14T23:07:52.190Z",
+  "generatedAt": "2026-12-14T23:31:28.558Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "docs/README.md",
-      "sha256": "9224f5eca8341414db3520d2abaf73fbd62eac608dca530c52f40648966a0906",
-      "size": 246743
+      "sha256": "6e38046737270ea86458be3082d4e7e30bef394ec66e45a687de90fa8d56a3cf",
+      "size": 247044
     },
     {
       "path": "docs/banner.png",
@@ -242,8 +242,8 @@
     },
     {
       "path": "lib/ops/Listeners.js",
-      "sha256": "7019eb41e19841eab2254eb3271dd7ae9ad0f1cab6f40e2f9ea1827776b67bc8",
-      "size": 15674
+      "sha256": "652b0ab5b5a00010f7d5a5c5be353db0002f71747b406a0c490856b3367d026d",
+      "size": 24677
     },
     {
       "path": "lib/ops/Logger.js",
@@ -486,6 +486,11 @@
       "size": 601
     },
     {
+      "path": "lib/webserver/Anomaly.js",
+      "sha256": "bb60de692eb07ccf16e2730749edb4f5e715b20727824922c9c92247123fdea6",
+      "size": 10438
+    },
+    {
       "path": "lib/webserver/RouteScopes.js",
       "sha256": "6a334aab83d2f82b71d602dc6a0e6b9ce7f6775d110af5b92a70dde22343ff54",
       "size": 7544
@@ -512,8 +517,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "36c38c5f210ed0d69d7b70e1d3449b72a84d2fd5199b39c0c1dd62bfef2a5962",
-      "size": 268486
+      "sha256": "69cc3757eab97a9d8d56173b9f12d3f5278957eb5251fc56f28aff2db73d01fb",
+      "size": 269915
     },
     {
       "path": "lib/webserver/kitView.js",
@@ -527,8 +532,8 @@
     },
     {
       "path": "lib/webserver/public/css/app.css",
-      "sha256": "7b8e4271be8b8b2e7a0345cd148e5f20fb4ac0d62fa9ed1e9848d75063f3881d",
-      "size": 131506
+      "sha256": "e041262f05eac6cd4549190ebf18b8f6895523ff397f96d06f9ad2d7e199bde6",
+      "size": 131932
     },
     {
       "path": "lib/webserver/public/css/theme.css",
@@ -602,8 +607,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "ca27806dc966311ed2fe34409cb4395ca7d78ed41d0d2ae9cbc7ccd81f25c958",
-      "size": 512356
+      "sha256": "5f399b0a9550c59de3f2d5eb5de8c2ec4c979c2e392b740ff5d544e75950c14f",
+      "size": 514202
     },
     {
       "path": "lib/webserver/public/js/login.js",
@@ -752,13 +757,13 @@
     },
     {
       "path": "lib/webserver/public/shared/ui-strings.js",
-      "sha256": "ba3cbdaeea4ed771ad488af0ce310ed89370f87ac174ed445e719439754ca2de",
-      "size": 14218
+      "sha256": "6c50232f290671054daf10ee243dfc903098cf86af7552b553212be54ce767ff",
+      "size": 14891
     },
     {
       "path": "lib/webserver/public/views/index.ejs",
-      "sha256": "4062d267805b4fada95a54ccb6a20f67ad5a23ee0470612952990e7f36181f9b",
-      "size": 153702
+      "sha256": "b11de5b95536be7a5c06e0f8f3698f0b6b6f23e3551ed1f9f51a34329d30d5eb",
+      "size": 154073
     },
     {
       "path": "lib/webserver/public/views/login.ejs",

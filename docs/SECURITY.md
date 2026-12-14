@@ -49,8 +49,9 @@ back-ported fixes, so always update to the newest release.
 - **A verified engine.** The bundled encryption engine is pinned to a tested version, checked against a checksum
   shipped inside Vaultonaut before it runs, and never taken from the system path.
 - **Visibility and fast containment.** A Security section shows how exposed the vault is, a posture score with one-click
-  fixes, the active sign-ins and API tokens, and a this-session event timeline — all current-state and strictly in
-  memory, with no persistent security log written to disk. A single **Lockdown** action locks every vault, stops all
+  fixes, the active sign-ins and API tokens, a this-session event timeline, and an on-demand check of what else on this
+  machine is listening and whether any of it is reachable from off-box — all current-state and strictly in memory, with
+  no persistent security log written to disk. A single **Lockdown** action locks every vault, stops all
   sharing, signs out every session, and revokes every token at once; it works only from the app on this computer. An
   optional, off-by-default alert can send a privacy-safe heads-up for a few high-stakes events (a new off-machine
   sign-in, a run of failed sign-ins, a token's first use, the network opening, and lockdown).

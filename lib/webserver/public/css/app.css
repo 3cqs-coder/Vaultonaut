@@ -1514,6 +1514,10 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 .sec-evt-label { font-weight: 600; }
 .sec-evt-when { flex: none; font-size: 12px; white-space: nowrap; color: var(--muted); }
 .sec-more { align-self: flex-start; margin-top: var(--sp-5); }
+/* SEC-16 host listener check, under the exposure summary. A quiet subhead + the same event-row styling as the timeline. */
+.sec-listeners { margin-top: var(--sp-6); border-top: 1px solid var(--border); padding-top: var(--sp-6); }
+.sec-subhead { margin: 0 0 var(--sp-4); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.sec-listeners .sec-list { gap: var(--sp-3); }
 /* Lockdown: a danger-accented ghost button. Resting state keeps the normal (accessible) text color and only the
    border is tinted, so contrast holds in every theme; the full danger fill appears on hover/focus as the affordance. */
 .sec-danger-btn { border-color: var(--danger); }
