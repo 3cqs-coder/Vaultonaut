@@ -56,6 +56,7 @@ All commands:
   vdisk unmount  <path|mount>      Unmount a vault (add --force if it is stuck; --recover as a last resort for a wedged drive, to avoid a restart)
   vdisk repair                     Release stale (crashed) mounts and clean up leftovers
   vdisk lock                       Lock (unmount) every mounted vault now
+  vdisk lockdown [--yes]           Contain everything now: lock all vaults, stop all sharing, sign out every session, revoke every API token
   vdisk autolock <minutes>         Auto-lock idle vaults after N minutes (0 = off)
   vdisk lock-on-sleep [on|off]     Lock mounted vaults when the computer sleeps (show state if omitted)
   vdisk auto-timestamp [on|off]    Record a trusted timestamp automatically after changes (show state if omitted)
