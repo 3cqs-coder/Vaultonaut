@@ -1490,7 +1490,12 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 .sec-reach-bad { background: var(--danger-soft); border-color: var(--danger-soft); color: var(--danger); }
 .sec-highlights { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-4); }
 .sec-hl { display: flex; align-items: center; gap: var(--sp-5); font-size: 13px; }
-.sec-hl-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--warn); }
+/* Highlight dots carry severity so a "reachable, no password" item never looks like a routine hygiene note. Colours
+   are theme tokens, so they stay legible (WCAG AA) in every theme, sepia included. */
+.sec-hl-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--muted); }
+.sec-hl-dot-bad { background: var(--danger); }
+.sec-hl-dot-warn { background: var(--warn); }
+.sec-hl-dot-info { background: var(--muted); }
 
 /* Rows (sessions + tokens) */
 .sec-list { display: flex; flex-direction: column; gap: var(--sp-4); }
@@ -1504,6 +1509,7 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 .sec-badge-read { background: var(--accent-soft); color: var(--accent-ink); }
 .sec-badge-write { background: var(--warn-bg); color: var(--warn); }
 .sec-badge-admin { background: var(--danger-soft); color: var(--danger); }
+.sec-badge-current { background: var(--good-bg); color: var(--good); margin-left: 0; margin-right: var(--sp-4); }
 
 /* Token create */
 .sec-add { margin-top: var(--sp-7); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: var(--sp-5) var(--sp-6); }
