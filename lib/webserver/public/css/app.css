@@ -741,7 +741,10 @@ button { font: inherit; }
 .dialog .advanced > .field + .field { margin-top: 14px; }
 /* The notifications "which events" list — a compact, evenly-spaced stack of event toggles. */
 .notify-events { display: grid; gap: 8px; margin-top: 4px; }
-.checkfield input[type="checkbox"] { flex: none; margin-top: 2px; }
+/* The event toggles sit inside a .field wrapper, so the generic `.field input { width:100% }` text-input styling would
+   otherwise stretch each checkbox to the full dialog width (and give it a text-input border/background/padding), shoving
+   its label off-screen and forcing the whole dialog wider. Keep these checkboxes natively sized and unstyled. */
+.checkfield input[type="checkbox"] { flex: none; margin-top: 2px; width: auto; padding: 0; border: 0; background: none; box-shadow: none; }
 .checkfield > span { display: block; }
 /* Share dialog: access-level chooser and the hand-off section. */
 .share-access, .field-group { border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; margin: 4px 0 14px; display: grid; gap: 8px; }
