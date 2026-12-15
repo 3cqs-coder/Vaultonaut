@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-15T00:51:50.855Z",
+  "generatedAt": "2026-12-15T05:23:04.505Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "docs/README.md",
-      "sha256": "3fc0426b5f23c9120b85d0cb478d7b652108cf2f1b9fcf38646074d9d593f02e",
-      "size": 247614
+      "sha256": "ef4d1be1cb50e71f37cb3d23eebe1bcd8bc55f63d54cd22dc4546d508240315a",
+      "size": 247851
     },
     {
       "path": "docs/banner.png",
@@ -242,8 +242,8 @@
     },
     {
       "path": "lib/ops/Listeners.js",
-      "sha256": "652b0ab5b5a00010f7d5a5c5be353db0002f71747b406a0c490856b3367d026d",
-      "size": 24677
+      "sha256": "31cc710b8ec30b77047a82bb77fa7a17b3e4e13a01bf036f92ff129e70e0c239",
+      "size": 33940
     },
     {
       "path": "lib/ops/Logger.js",
@@ -517,8 +517,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "34c10d3db63c621defa712eb5e83650f319f1e90708905e0b8e77424b5623098",
-      "size": 275343
+      "sha256": "308e0306608990786de7c5fae323402d4721a2ba2d46c49ed1c8f44188f33890",
+      "size": 275910
     },
     {
       "path": "lib/webserver/kitView.js",
@@ -532,8 +532,8 @@
     },
     {
       "path": "lib/webserver/public/css/app.css",
-      "sha256": "c260b599c56c217c7c0ef3db25842156f7e8815756b089c71f49ce8672d8cf13",
-      "size": 132360
+      "sha256": "40a984c72372de321948e1f5ad2e92888a2737623c903c8374b51ab730ff4bd4",
+      "size": 133172
     },
     {
       "path": "lib/webserver/public/css/theme.css",
@@ -607,8 +607,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "f7c2453b34688315d230857e0ac2bf2decece5b099a3620a2ecdffa200cd332e",
-      "size": 517190
+      "sha256": "f551fa40af47c872cc7ba7dc17c1b951b9f04a537fccb742499ce789239f8564",
+      "size": 518192
     },
     {
       "path": "lib/webserver/public/js/login.js",
@@ -757,8 +757,8 @@
     },
     {
       "path": "lib/webserver/public/shared/ui-strings.js",
-      "sha256": "eb40fb7a72683af58515a124b52bc279018149469b64312b9a605208fd8a9eab",
-      "size": 15887
+      "sha256": "1d994af0a5441757da6968b243987c5436d8bed03806c28cc3fee268b369fcff",
+      "size": 16342
     },
     {
       "path": "lib/webserver/public/views/index.ejs",
