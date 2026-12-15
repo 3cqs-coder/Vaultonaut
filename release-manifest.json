@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-15T00:12:25.379Z",
+  "generatedAt": "2026-12-15T00:51:50.855Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -487,8 +487,8 @@
     },
     {
       "path": "lib/webserver/Anomaly.js",
-      "sha256": "2bd96434915e49527ed70e2a68f2c2d0485589c597ab7e3180314f910bd61d40",
-      "size": 11824
+      "sha256": "ed0a078dedea7d88b390ed21d7bf20e39bd12024e154fa5ef5b5282592ca8940",
+      "size": 12615
     },
     {
       "path": "lib/webserver/RouteScopes.js",
@@ -517,8 +517,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "3db3469a943ab8dfd7b00bf99d458d049f00e2b500bed50e47b05f27e02b6356",
-      "size": 274894
+      "sha256": "34c10d3db63c621defa712eb5e83650f319f1e90708905e0b8e77424b5623098",
+      "size": 275343
     },
     {
       "path": "lib/webserver/kitView.js",
@@ -607,8 +607,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "12b795642d909691c8a623d2e271d2cb586906909fe5065c8be25a224e457054",
-      "size": 517139
+      "sha256": "f7c2453b34688315d230857e0ac2bf2decece5b099a3620a2ecdffa200cd332e",
+      "size": 517190
     },
     {
       "path": "lib/webserver/public/js/login.js",
