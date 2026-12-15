@@ -51,7 +51,13 @@ back-ported fixes, so always update to the newest release.
 - **Visibility and fast containment.** A Security section shows how exposed the vault is, a posture score with one-click
   fixes, the active sign-ins and API tokens, a this-session event timeline, and an on-demand check of what else on this
   machine is listening and whether any of it is reachable from off-box — all current-state and strictly in memory, with
-  no persistent security log written to disk. A single **Lockdown** action locks every vault, stops all
+  no persistent security log written to disk.
+- **Behavioral throttling on exposed interfaces.** When the interface is reachable from the network, each off-box
+  source is scored on how it behaves over a short rolling window — failed sign-ins, scanning across many endpoints,
+  sequential id enumeration, request bursts — and a source that looks automated is slowed or briefly blocked, on top
+  of the fixed rate limits. The scoring is deterministic, bounded in memory, and never applied to the local loopback
+  interface, so the owner on this computer is never throttled. It records nothing to disk; a blocked source and the
+  reason are shown in the Security section while the block lasts, and the owner can clear it. A single **Lockdown** action locks every vault, stops all
   sharing, signs out every session, and revokes every token at once; it works only from the app on this computer. An
   optional, off-by-default alert can send a privacy-safe heads-up for a few high-stakes events (a new off-machine
   sign-in, a run of failed sign-ins, a token's first use, the network opening, and lockdown).
