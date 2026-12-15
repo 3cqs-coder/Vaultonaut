@@ -50,7 +50,7 @@ back-ported fixes, so always update to the newest release.
   shipped inside Vaultonaut before it runs, and never taken from the system path.
 - **Visibility and fast containment.** A Security section shows how exposed the vault is, a posture score with one-click
   fixes, the active sign-ins and API tokens, a this-session event timeline, and a check of what else on this machine is
-  listening and whether any of it is reachable from the network — grouped one row per port, led by at-a-glance counts,
+  listening and whether any of it is open to the network — grouped one row per port, led by at-a-glance counts,
   with a live count of how many connections each has open (a count only, never a remote address) that refreshes every
   couple of seconds while the view is open — all current-state and strictly in memory, with no persistent security log
   written to disk. The listener check is on by default, and you can turn it off under Settings → Privacy. When it is
