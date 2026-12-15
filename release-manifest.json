@@ -3,7 +3,7 @@
   "product": "Vaultonaut",
   "version": "1.6.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-15T05:23:04.505Z",
+  "generatedAt": "2026-12-15T14:12:03.795Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "docs/README.md",
-      "sha256": "ef4d1be1cb50e71f37cb3d23eebe1bcd8bc55f63d54cd22dc4546d508240315a",
-      "size": 247851
+      "sha256": "6f02cdfbd6d6d06da9d3bc5fd142ef79e1a1a9012769fb06a622600260268e99",
+      "size": 248096
     },
     {
       "path": "docs/banner.png",
@@ -492,8 +492,8 @@
     },
     {
       "path": "lib/webserver/RouteScopes.js",
-      "sha256": "4465584c280296f6afad6cf66e17922a170ef7040ee5cbac92cd8d8120c6b286",
-      "size": 7590
+      "sha256": "a7077835072bb043d5176d4876e0741df5f2f67e96ba491b846b08800bd1f1d0",
+      "size": 7612
     },
     {
       "path": "lib/webserver/SessionRegistry.js",
@@ -517,8 +517,8 @@
     },
     {
       "path": "lib/webserver/index.js",
-      "sha256": "308e0306608990786de7c5fae323402d4721a2ba2d46c49ed1c8f44188f33890",
-      "size": 275910
+      "sha256": "c7c4c31917787d6395f1ec7b0afc4cbad64256db9c26bcd2ca2f5a14d2b1edd5",
+      "size": 276243
     },
     {
       "path": "lib/webserver/kitView.js",
@@ -532,8 +532,8 @@
     },
     {
       "path": "lib/webserver/public/css/app.css",
-      "sha256": "40a984c72372de321948e1f5ad2e92888a2737623c903c8374b51ab730ff4bd4",
-      "size": 133172
+      "sha256": "169eebc0ce22ba476db08598c30ce2dc53fb2fee86aa99810597c0e9df3a7f1e",
+      "size": 135520
     },
     {
       "path": "lib/webserver/public/css/theme.css",
@@ -607,8 +607,8 @@
     },
     {
       "path": "lib/webserver/public/js/app.js",
-      "sha256": "f551fa40af47c872cc7ba7dc17c1b951b9f04a537fccb742499ce789239f8564",
-      "size": 518192
+      "sha256": "8f045e1a3bec409f266a20811ece0743f6e931d9633182ea79c513e328baa265",
+      "size": 524961
     },
     {
       "path": "lib/webserver/public/js/login.js",
@@ -757,13 +757,13 @@
     },
     {
       "path": "lib/webserver/public/shared/ui-strings.js",
-      "sha256": "1d994af0a5441757da6968b243987c5436d8bed03806c28cc3fee268b369fcff",
-      "size": 16342
+      "sha256": "049bfaca4cb1a47043389cbc5b68c7c37953ce55744ae70644c9c7e549f80575",
+      "size": 16426
     },
     {
       "path": "lib/webserver/public/views/index.ejs",
-      "sha256": "81de466c27de9435ae34e20cdfc22b00642dff8a1b0f12da1cc48d9824273aef",
-      "size": 154852
+      "sha256": "764293c2a8f3c6e06a2ac147e7856b23dd0800b1fefc5fec41bc1be0a4791059",
+      "size": 155010
     },
     {
       "path": "lib/webserver/public/views/login.ejs",

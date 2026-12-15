@@ -1520,15 +1520,43 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 /* SEC-16 host listener check, under the exposure summary. A quiet subhead + the same event-row styling as the timeline. */
 .sec-listeners { margin-top: var(--sp-6); border-top: 1px solid var(--border); padding-top: var(--sp-6); }
 .sec-subhead { margin: 0 0 var(--sp-4); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
-.sec-listeners .sec-list { gap: var(--sp-3); }
-/* Grouped listener row: the bind descriptor sits quietly after the port/proto; the right side carries the live
-   connection count (when any) then the scope word. The "live" marker is a dot PLUS its count text — never colour alone
-   (WCAG 1.4.1) — tinted with the accent (an "in use" signal, not an alarm). All colours are theme tokens. */
+.sec-listeners .sec-list { gap: var(--sp-2); }
+/* Stat header: the verdict in a few big numbers, so the panel reads at a glance instead of as a wall of rows. Tiles
+   flex and wrap; each is a big figure over a small label, tinted by role via theme tokens only. */
+.sec-lsn-stats { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin-bottom: var(--sp-5); }
+.sec-stat { flex: 1 1 0; min-width: 92px; padding: var(--sp-4) var(--sp-5); border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel-2); }
+.sec-stat-n { font-size: 22px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--text); }
+.sec-stat-l { margin-top: 2px; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.sec-stat-live .sec-stat-n { color: var(--accent-ink); }
+.sec-stat-live { border-color: var(--accent-quiet); background: var(--accent-soft); }
+/* Listener row. Reachable-but-idle rows are quiet (muted port, no right-side badge — the header already said
+   "reachable"); active rows are emphasised and float to the top; link-local (the exception) is de-emphasised and
+   tagged. The live marker is a dot PLUS the count text — never colour alone (WCAG 1.4.1). */
+.sec-lsn-row { align-items: center; }
+.sec-lsn-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; margin-right: var(--sp-5); background: var(--muted); }
+.sec-lsn-dot-idle { background: var(--border-strong, var(--border)); }
+.sec-lsn-dot-link { background: var(--muted); }
+.sec-lsn-dot-live { background: var(--accent); }
+.sec-lsn-port { color: var(--text); }
+.sec-lsn-row.is-active .sec-lsn-port { font-weight: 700; }
+.sec-lsn-row:not(.is-active) .sec-lsn-port { color: var(--text-2, var(--text)); }
+.sec-lsn-row.is-link { opacity: .75; }
 .sec-lsn-bind { font-size: 12px; }
+.sec-lsn-right { margin-left: auto; white-space: nowrap; }
 .sec-lsn-scope { white-space: nowrap; }
-.sec-lsn-active { display: inline-flex; align-items: center; gap: var(--sp-3); margin-right: var(--sp-5); color: var(--accent-ink); font-weight: 600; white-space: nowrap; }
+.sec-lsn-active { display: inline-flex; align-items: center; gap: var(--sp-3); color: var(--accent-ink); font-weight: 600; white-space: nowrap; }
 .sec-lsn-live { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--accent); }
-@media (prefers-reduced-motion: no-preference) { .sec-lsn-live { animation: devPulse 1.6s var(--ease) infinite; } }
+@media (prefers-reduced-motion: no-preference) {
+	.sec-lsn-dot-live, .sec-lsn-live { animation: devPulse 1.6s var(--ease) infinite; }
+	/* Delta highlight: a row whose live count changed this refresh gets one brief accent wash, then eases back — change
+	   is shown as a fading pulse, not a hard flicker (the "live but not jarring" pattern). */
+	.sec-lsn-flash { animation: secLsnFlash 1.4s var(--ease) 1; }
+}
+@keyframes secLsnFlash { 0% { background: var(--accent-soft); } 100% { background: transparent; } }
+/* "Show all N" / "Show fewer": a quiet full-width ghost control for the folded idle tail. */
+.sec-lsn-more { margin-top: var(--sp-3); width: 100%; padding: var(--sp-3); font-size: 12px; font-weight: 600; color: var(--muted); background: none; border: 1px dashed var(--border); border-radius: var(--radius-sm); cursor: pointer; }
+@media (hover: hover) { .sec-lsn-more:hover { color: var(--text); border-color: var(--accent-quiet); } }
+.sec-lsn-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* Lockdown: a danger-accented ghost button. Resting state keeps the normal (accessible) text color and only the
    border is tinted, so contrast holds in every theme; the full danger fill appears on hover/focus as the affordance. */
 .sec-danger-btn { border-color: var(--danger); }
