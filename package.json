@@ -1,6 +1,6 @@
 {
   "name": "vaultonaut",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Simple, cross-platform, real-time encrypted virtual disks. Create a portable encrypted vault and mount it as an ordinary drive; files are encrypted and decrypted on the fly.",
   "main": "lib/index.js",
   "author": "3CQS",
@@ -55,7 +55,7 @@
     "jimp": "^2.3.1",
     "mammoth": "^1.13.1",
     "minisearch": "^7.2.0",
-    "read-excel-file": "^9.3.27",
+    "read-excel-file": "^9.3.29",
     "tesseract.js": "^7.0.0",
     "unpdf": "^3.1.0",
     "unzipper": "^0.12.5"

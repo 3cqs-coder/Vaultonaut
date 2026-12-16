@@ -1,9 +1,9 @@
 {
   "schema": "vaultonaut-release-1",
   "product": "Vaultonaut",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "algo": "sha256",
-  "generatedAt": "2026-12-16T01:51:36.713Z",
+  "generatedAt": "2026-12-16T13:38:19.478Z",
   "files": [
     {
       "path": "CONTRIBUTING.md",
@@ -777,7 +777,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "e01e595cb09039cb36d536e44766da73d40a687b979aa42071d1e04039155721",
+      "sha256": "7cd4666392ac412ad2b97c14f80ca9357de906b2d8cc872b6ae13c80d67ecc12",
       "size": 1979
     },
     {
