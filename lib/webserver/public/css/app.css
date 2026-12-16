@@ -128,9 +128,6 @@ body {
 .side-ic { width: 18px; height: 18px; flex: 0 0 auto; opacity: .9; }
 .side-link.on .side-ic { opacity: 1; }
 .side-txt { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.side-badge { margin-left: auto; min-width: 18px; height: 18px; padding: 0 5px; border-radius: var(--radius-pill);
-	background: var(--danger); color: #fff; font-size: 10.5px; font-weight: 700; line-height: 18px;
-	text-align: center; font-variant-numeric: tabular-nums; }
 .side-foot { margin-top: auto; padding-top: 10px; display: flex; }
 .side-collapse-btn { margin-left: auto; width: 30px; height: 30px; display: inline-grid; place-items: center;
 	border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; padding: 0; }
@@ -166,7 +163,7 @@ body {
 
 /* Collapsed rail — icons only, labels and group headers hidden. */
 .app.rail-collapsed .sidebar { width: 58px; padding-left: 8px; padding-right: 8px; }
-.app.rail-collapsed .side-txt, .app.rail-collapsed .side-group-label, .app.rail-collapsed .side-badge { display: none; }
+.app.rail-collapsed .side-txt, .app.rail-collapsed .side-group-label { display: none; }
 .app.rail-collapsed .side-link { justify-content: center; padding-left: 0; padding-right: 0; border-left-width: 0; border-radius: 9px; }
 .app.rail-collapsed .side-collapse-btn svg { transform: scaleX(-1); }
 
@@ -1358,7 +1355,7 @@ body.notes-mode .app { display: none; }
 .notes-mode-brand h1 { font-size: 21px; margin: 0; }
 .notes-mode-card .lead { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .notes-mode-back { justify-self: start; font-size: 13px; color: var(--accent-ink); text-decoration: none; }
-.notes-mode-back:hover { text-decoration: underline; }
+@media (hover: hover) { .notes-mode-back:hover { text-decoration: underline; } }
 .notes-mode-card .dialog-actions { position: static; margin: 0; padding: 0; border: 0; background: none; justify-content: flex-end; }
 .notes-mode-result { margin: 0; color: var(--muted); font-size: 13px; }
 .notes-mode-result.bad { color: var(--danger); } /* neutral status (Opening…) stays muted; only a real error is red */
@@ -1412,7 +1409,7 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 .notes-pm-navitem { display: flex; align-items: center; gap: 11px; width: 100%; text-align: left; padding: 8px 10px; border: 0; border-left: 3px solid transparent; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; font: inherit; font-size: 13.5px; font-weight: 500; margin-bottom: 1px; }
 .notes-pm-navitem .notes-pm-ic { width: 18px; text-align: center; opacity: .9; flex: none; }
 .notes-pm-navitem .notes-pm-count { margin-left: auto; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.notes-pm-navitem:hover { background: var(--hover); color: var(--text); }
+@media (hover: hover) { .notes-pm-navitem:hover { background: var(--hover); color: var(--text); } }
 .notes-pm-navitem.on { color: var(--accent-ink); font-weight: 600; background: var(--accent-soft); border-left-color: var(--accent-btn); border-radius: 0 8px 8px 0; }
 .notes-pm-watch { padding: 0 10px 4px; flex: none; }
 .notes-pm-breach { font-size: 11.5px; color: var(--muted); padding: 2px 10px 4px; display: flex; gap: 6px; align-items: center; }
@@ -1429,7 +1426,7 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 /* The item list becomes a vertical, two-line row list. The health panel keeps its own .note-item chips (scoped out). */
 .notes-pm-listpane .notes-list { display: block; flex: 1 1 auto; overflow: auto; max-height: none; margin: 0; padding: 4px 0; }
 .notes-pm-listpane .note-item { display: flex; align-items: center; gap: 11px; width: 100%; max-width: none; white-space: normal; padding: 10px 14px; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; }
-.notes-pm-listpane .note-item:hover { background: var(--hover); }
+@media (hover: hover) { .notes-pm-listpane .note-item:hover { background: var(--hover); } }
 .notes-pm-listpane .note-item.active { box-shadow: inset 3px 0 0 var(--accent-btn); }
 .notes-pm-listpane .note-item.active .note-nm { color: var(--accent-ink); }
 .note-badge { width: 34px; height: 34px; flex: none; display: grid; place-items: center; border-radius: 9px; background: var(--panel-2); color: var(--accent-ink); font-size: 17px; }
@@ -1558,9 +1555,14 @@ body.notes-mode #notesDialog { width: min(980px, 96vw); max-width: 96vw; max-hei
 @media (hover: hover) { .sec-lsn-more:hover { color: var(--text); border-color: var(--accent-quiet); } }
 .sec-lsn-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* Lockdown: a danger-accented ghost button. Resting state keeps the normal (accessible) text color and only the
-   border is tinted, so contrast holds in every theme; the full danger fill appears on hover/focus as the affordance. */
+   border is tinted, so contrast holds in every theme; the full danger fill appears on hover/focus as the affordance.
+   The fill uses --danger-fill (the darker red), not --danger, so white label text keeps WCAG AA contrast in every
+   theme — in dark, --danger is a light salmon that fails AA under white text. Keyboard focus applies on any device, so
+   :focus-visible is not gated; the hover rule is behind @media (hover: hover) so a tap on a touch device does not leave
+   the button stuck in the full-red state. */
 .sec-danger-btn { border-color: var(--danger); }
-.sec-danger-btn:hover, .sec-danger-btn:focus-visible { background: var(--danger); color: #fff; border-color: var(--danger); }
+.sec-danger-btn:focus-visible { background: var(--danger-fill); color: #fff; border-color: var(--danger); }
+@media (hover: hover) { .sec-danger-btn:hover { background: var(--danger-fill); color: #fff; border-color: var(--danger); } }
 .sec-badge { display: inline-block; margin-left: var(--sp-4); padding: 1px 8px; border-radius: var(--radius-pill); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; background: var(--panel); color: var(--muted); }
 .sec-badge-read { background: var(--accent-soft); color: var(--accent-ink); }
 .sec-badge-write { background: var(--warn-bg); color: var(--warn); }
