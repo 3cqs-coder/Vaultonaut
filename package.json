@@ -47,7 +47,7 @@
   },
   "dependencies": {
     "@hyzyla/pdfium": "^3.0.1",
-    "@noble/curves": "^2.5.0",
+    "@noble/curves": "^2.5.1",
     "archiver": "^8.0.0",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
